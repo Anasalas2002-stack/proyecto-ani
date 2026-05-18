@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/proyecto-ani/sw.js', { scope: '/proyecto-ani/' })})}
